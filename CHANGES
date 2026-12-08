@@ -1,0 +1,8 @@
+1.0.2 2026-12-08
+  - added README citation section.
+  - added conditional licence and ethics status section.
+  - added factual at-a-glance summary.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
+1.0.1 2026-12-08
+  - NEMAR BIDS conversion of The mpib_ecomp_sourcedata dataset (DOI 10.12751/g-node.lir3qw): 64 BrainVision EEG recordings from 32 participants (tasks single and dual) converted without altering the signals; EyeLink eye-tracking, behaviour and info files of the sourcedata record were not converted (see README). Upstream sourcedata CHANGES.txt lists its 1.0.1 (2022-03-17, authors updated) and 1.0.0 (2022-01-01, initial release, recording dates anonymised) releases, which are upstream release notes, not versions of this BIDS deposit.

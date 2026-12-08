@@ -1,0 +1,19 @@
+{
+  "TaskName": "Single-stream averaging task",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 2174.039,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Sequential number integration, single-stream (averaging) condition: on each trial participants viewed a sequence of 10 digits (1-9, five red and five blue) and judged whether the average of all 10 samples, regardless of colour, was larger or smaller than 5 (associated publication, Experimental design). Upstream stream label: single."
+}

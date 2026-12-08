@@ -1,0 +1,19 @@
+{
+  "TaskName": "Dual-stream comparison task",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1982.879,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Sequential number integration, dual-stream (comparison) condition: on each trial participants viewed a sequence of 10 digits (1-9, five red and five blue) and judged whether the red or the blue samples had the higher average value (associated publication, Experimental design). Upstream stream label: dual."
+}

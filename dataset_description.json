@@ -1,0 +1,30 @@
+{
+  "Name": "The mpib_ecomp_sourcedata dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "PDDL-1.0",
+  "Authors": [
+    "Stefan Appelhoff",
+    "Ralph Hertwig",
+    "Bernhard Spitzer"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.12751/g-node.lir3qw",
+      "URL": "https://doi.org/10.12751/g-node.lir3qw"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1101/2022.03.31.486560",
+    "https://doi.org/10.12751/g-node.lir3qw",
+    "https://doi.org/10.12751/g-node.9rtg6f",
+    "https://doi.org/10.12751/g-node.jtfg5d",
+    "https://doi.org/10.5281/zenodo.6411287",
+    "https://doi.org/10.5281/zenodo.6411313"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the ethics committee of the Max Planck Institute for Human Development."
+  ],
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

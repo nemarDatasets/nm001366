@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "Upstream DataLad subject folder label (sub-01 to sub-32 in the sourcedata record); one label per real participant, each with one single-task and one dual-task recording. No demographics were carried from the upstream per-recording info files."
+  }
+}
