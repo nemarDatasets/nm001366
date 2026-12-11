@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "The mpib_ecomp_sourcedata dataset",
+  "description": "Raw scalp EEG recordings from 32 participants performing the eComp numerical judgment experiment at the Max Planck Institute for Human Development, Berlin. Participants judged rapid sequences of ten digits, shown in red and blue, in a single-stream averaging task and a dual-stream comparison task. The data are a BIDS conversion of the upstream BrainVision source data, comprising 64 recordings with 64 EEG, 2 EOG and 1 ECG channels sampled at 1000 Hz.",
+  "methods_description": "EEG was recorded with 64 active actiCap electrodes and a BrainAmp DC amplifier, with an FCz reference. Sampling was at 1000 Hz with a 0.016 Hz high-pass and a 450 Hz anti-aliasing low-pass filter. HEOG, VEOG and ECG channels were also recorded. Each participant completed 300 trials in each of the two tasks. Signals are deposited as recorded, without filtering or resampling.",
+  "license": "PDDL-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Stefan Appelhoff": {
       "orcid": "0000-0001-8002-0877",
@@ -27,6 +32,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "numerical judgment"
+    },
+    {
+      "term": "numerical averaging"
+    },
+    {
+      "term": "decision making"
+    },
+    {
+      "term": "electrooculography"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.12751/g-node.lir3qw",
@@ -69,43 +94,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "The mpib_ecomp_sourcedata dataset",
-  "license": "PDDL-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "17.92 GB (193 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "description": "Raw scalp EEG recordings from 32 participants performing the eComp numerical judgment experiment at the Max Planck Institute for Human Development, Berlin. Participants judged rapid sequences of ten digits, shown in red and blue, in a single-stream averaging task and a dual-stream comparison task. The data are a BIDS conversion of the original BrainVision source data, with 64 EEG channels plus EOG and ECG, sampled at 1000 Hz.",
-  "methods_description": "EEG was recorded with 64 active actiCap electrodes and a BrainAmp DC amplifier, using an FCz reference, 1000 Hz sampling, a 0.016 Hz high-pass filter and a 450 Hz anti-aliasing low-pass filter. HEOG, VEOG and ECG were also recorded. Each participant completed 300 trials per task. The signals are deposited as recorded, without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "numerical judgment"
-    },
-    {
-      "term": "numerical averaging"
-    },
-    {
-      "term": "decision making"
-    },
-    {
-      "term": "perceptual averaging"
-    }
-  ],
-  "source_hash": "d12749f7f24b0b8b81007d1d821c8859590f9f74315f1ba53de3115ce5ec9452"
+  "source_hash": "8ccdee30c2f9ba7262d9dd4e419a248966ac799244558b52c6dad95090b0a0d7"
 }
