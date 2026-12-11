@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: The mpib_ecomp_sourcedata dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative"
+}
