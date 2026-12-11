@@ -11,7 +11,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.12751/g-node.lir3qw",
-      "URL": "https://doi.org/10.12751/g-node.lir3qw"
+      "URL": "https://doi.org/10.12751/g-node.lir3qw",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
