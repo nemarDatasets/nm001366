@@ -1,5 +1,9 @@
+1.0.4  2026-12-14
+  - Store all 64 BrainVision headers and 64 marker files as regular Git text, preserving their original bytes and recording samples.
+  - Correct the 1.0.3 inventory statement: the upstream PDDL-1.0 licence is declared in dataset_description.json and README, without a standalone LICENSE file.
+
 1.0.3  2026-12-11
-  - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
+  - Ensure .gitattributes and regular-Git NeuralReport QC summary. Licence declared in dataset_description.json and README; no standalone LICENSE file was included.
 
 1.0.2 2026-12-08
   - added README citation section.

@@ -26,6 +26,6 @@
   "EthicsApprovals": [
     "The study was approved by the ethics committee of the Max Planck Institute for Human Development."
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
