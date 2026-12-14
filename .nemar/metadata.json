@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The mpib_ecomp_sourcedata dataset",
-  "description": "Raw scalp EEG recordings from 32 participants in the eComp experiment, conducted at the Max Planck Institute for Human Development in Berlin. Participants judged rapid sequences of ten digits (five red, five blue) in two tasks: single-stream averaging and dual-stream comparison. The BIDS conversion contains 64 BrainVision recordings with 64 EEG, 2 EOG and 1 ECG channels sampled at 1000 Hz.",
-  "methods_description": "EEG was recorded with 64 active actiCap electrodes and a BrainAmp DC amplifier, using an FCz reference and a 1000 Hz sampling rate (0.016 Hz high-pass, 450 Hz anti-aliasing low-pass). Each participant performed 300 trials in each of two tasks: judging whether the average of all ten digits was larger or smaller than 5, or whether the red or blue digits had the higher average. Signals are deposited as recorded, without filtering or resampling.",
+  "description": "Raw scalp EEG recordings from the eComp experiment conducted at the Max Planck Institute for Human Development, Berlin. Thirty-two participants judged rapid sequences of ten red and blue digits in a single-stream averaging task and a dual-stream comparison task. The dataset includes 64 BrainVision recordings with 64 EEG, 2 EOG and 1 ECG channels sampled at 1000 Hz, converted to BIDS from the original sourcedata release.",
+  "methods_description": "EEG was recorded with 64 active actiCap electrodes and a BrainAmp DC amplifier, referenced to FCz, at 1000 Hz with a 0.016 Hz high-pass and 450 Hz anti-aliasing low-pass. Each participant performed 300 trials per task (single-stream averaging and dual-stream comparison). HEOG, VEOG and ECG were also recorded. Signals are deposited unfiltered, as recorded.",
   "license": "PDDL-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,10 +43,10 @@
       "term": "decision making"
     },
     {
-      "term": "numerical averaging"
+      "term": "averaging"
     },
     {
-      "term": "BIDS"
+      "term": "perceptual categorization"
     }
   ],
   "related_identifiers": [
@@ -109,5 +109,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "39f15f489322f39870bdabae614866407b16b2d1a6cf414624094e0d5392be69"
+  "source_hash": "229ad2a0b08be143f13daf64e444204743a2f7cb2fdb7ac4b962df1e012212ce"
 }
